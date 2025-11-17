@@ -1,0 +1,22 @@
+{
+    "name"       : "Проверка режима вычислений (fullPrecision)",
+    "guid"       : "asc.{8ADBA386-F965-9B32-E5D9-66CC701D4187}",
+    "version"    : "1.0",
+
+    "variations" : [
+        {
+            "description"         : "Проверка режима вычислений (fullPrecision)",
+            "url"                 : "index.html",
+            "icons"               : ["resources/img/icon.png", "resources/img/icon@2x.png"],
+			"isViewer"            : false,
+            "EditorsSupport"	  : [ "cell" ],
+			"isVisual"            : false,
+            "isModal"             : false,
+            "isInsideMode"        : false,
+            "isSystem"            : true,
+            "initDataType"        : "none",
+            "isUpdateOleOnResize" : false,
+            "events": ["onDocumentContentReady"]
+        }
+    ]
+}
